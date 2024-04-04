@@ -4,11 +4,11 @@ Alexander Patalenski | Emil Dotchevski
 
 # Introduction
 
-Appler is an Apple ][ emulator for IBM PC, written in 8088 assembly, running on MS-DOS. It was developed in 1990, at a time when Apple IIe was still in production, so Appler is one of the first Apple ][ emulators ever made; it is probably also the fastest, although this distinction is no longer important.
+Appler is an Apple \]\[ emulator for IBM PC, written in 8088 assembly, running on MS-DOS. It was developed in 1990, at a time when Apple IIe was still in production, so Appler is one of the first Apple \]\[ emulators ever made; it is probably also the fastest, although this distinction is no longer important.
 
 This repo contains the executable binaries as well as the complete source code. Distributed under the Boost Software License - Version 1.0.
 
-At the time of this writing, Apple ][ is an antique and MS-DOS is obsolete. However, Appler still runs on [DOSBOX](https://www.dosbox.com/) on Windows or on Mac. So now you can play Apple ][ games running on Appler running on DOSBOX running on MacOS. :)
+At the time of this writing, Apple \]\[ is an antique and MS-DOS is obsolete. However, Appler still runs on [DOSBox](https://www.dosbox.com/) on Windows or on Mac. So now you can play Apple \]\[ games running on Appler running on DOSBox running on MacOS. :)
 
 # Contents
 1. [Running Appler](#1-running-appler)
@@ -42,7 +42,7 @@ III. [The Electric Duet, improved](#iii-the-electric-duet-improved)
 
 To download Appler, click the green `Code` button in GitHub, and in the drop-down menu select `Download ZIP`. Double-click the downloaded file to unzip it.
 
-Next, download and install DOSBOX from https://www.dosbox.com/. Run DOSBOX, and on its command prompt enter the following commands (replacing `<path-to-appler` with the location where you unzipped Appler):
+Next, download and install DOSBox from https://www.dosbox.com/. Run DOSBox, and on its command prompt enter the following commands (replacing `<path-to-appler` with the location where you unzipped Appler):
 
 ```
 mount c <path-to-appler>
@@ -55,14 +55,14 @@ appler
 
 Feel free to create GitHub issues, hopefully I can help.
 
- Appler's startup disk boots the classic Apple ][ game Lode Runner. A lot of Apple ][ software is available for download at:
+ Appler's startup disk boots the classic Apple \]\[ game Lode Runner. A lot of Apple \]\[ software is available for download at:
 
  * https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/
  * https://apple2online.com/
 
-# 3. The amazing Apple ][
+# 3. The amazing Apple \]\[
 
-Before talking about Appler, I should introduce the machine it emulates, the amazing Apple ][.
+Before talking about Appler, I should introduce the machine it emulates, the amazing Apple \]\[.
 
 ## The humble beginning
 
@@ -76,13 +76,13 @@ Wozniak designed and put together the Apple I, which was sold as a kit, meaning 
 
 Notice the compact cassette player. Back in those days, when you booted up the computer, there was no software loaded on it. You either write the code every time you turn the power on, or else read it from a cassette tape.
 
-Next was the Apple ][, which had a yellowish skin:
+Next was the Apple \]\[, which had a yellowish skin:
 
 ![IMKO2](images/IMKO2.jpg)
 
 Curiously, it supported the Cyrillic alphabet right out of the box.
 
-I'm kidding of course, the above is the Bulgarian-made clone of the Apple ][. If you read the screen, it says `ИМКО   2`. You probably wonder why its name contains 3 spaces, that's because the engineers hacked directly into the binary code of the original ROM, where they simply replaced the 8 bytes that spelled Apple ][.
+I'm kidding of course, the above is the Bulgarian-made clone of the Apple \]\[. If you read the screen, it says `ИМКО   2`. You probably wonder why its name contains 3 spaces, that's because the engineers hacked directly into the binary code of the original ROM, where they simply replaced the 8 bytes that spelled Apple \]\[.
 
 It is perhaps unfair to introduce the illegal clone before the original American masterpiece, but let me assure you, behind the commie skin the brilliance of Wozniak's design was intact, and it was built like a tank. The entire bottom of the case, on which everything else is bolted on, is a solid 2mm steel plate which doubles as a giant heat sink for 100% silent operation:
 
@@ -90,23 +90,23 @@ It is perhaps unfair to introduce the illegal clone before the original American
 
 I don't know how much one of these cost, because in Communist Bulgaria such things were considered "means of production" and nobody could own one. Instead, they were available for free use at schools and at public computing centers.
 
-> Interesting detail: the original Apple ][+ did not support lowercase letters in text mode. This design shortcomming worked out great for the Bulgarians, because it meant that Western software didn't generally attempt to display lowercase, so that section of the character set could be used to add Cyrillic letters in a backwards-compatible manner; it is as if Wozniak had reserved space for Cyrillic in the original 7-bit character set.
+> Interesting detail: the original Apple \]\[+ did not support lowercase letters in text mode. This design shortcomming worked out great for the Bulgarians, because it meant that Western software didn't generally attempt to display lowercase, so that section of the character set could be used to add Cyrillic letters in a backwards-compatible manner; it is as if Wozniak had reserved space for Cyrillic in the original 7-bit character set.
 
 ---
 
 ## Hardware
 
-Enough about this Commie business. Naturally, the actual Apple ][  looked a lot nicer:
+Enough about this Commie business. Naturally, the actual Apple \]\[  looked a lot nicer:
 
 ![Apple II](images/Apple2.jpg)
 
-The Apple ][ uses the 6502 CPU, which was designed by a team lead by Chuck Peddle. The team worked for Motorola and proposed an idea for a new, cheaper, faster CPU. The company rejected it, the entire team quit and joined MOS Technology, which produced what became known as the 6502 (the Bulgarians copied that too, making the 100% compatible CM630).
+The Apple \]\[ uses the 6502 CPU, which was designed by a team lead by Chuck Peddle. The team worked for Motorola and proposed an idea for a new, cheaper, faster CPU. The company rejected it, the entire team quit and joined MOS Technology, which produced what became known as the 6502 (the Bulgarians copied that too, making the 100% compatible CM630).
 
-But as great as the 6502 was, at the heart of Apple ][ is Wozniak's brilliant design. He alone designed the hardware as well as the system software.
+But as great as the 6502 was, at the heart of Apple \]\[ is Wozniak's brilliant design. He alone designed the hardware as well as the system software.
 
 If one studied the overall system design, it became clear that Wozniak was driven by a simple principle: if there was a way to save 5c in production cost, at the expense of making the life of the programmer 100x more difficult, he'd totally go for it.
 
-As an example, consider the floppy disk controller for Apple ][:
+As an example, consider the floppy disk controller for Apple \]\[:
 
 ![IBM PC/XT Floppy Disk Controller](images/IBM_PC_XT_Floppy_Controller.jpg)
 
@@ -114,9 +114,9 @@ Just kidding. :) The above is the floppy disk controller for the IBM PC/XT. The 
 
 ![Apple 2 Floppy Disk Controller](images/disk-ii-inteface-card.jpg)
 
-If you wonder how can these two cards do the same thing, they really don't. The IBM controller has its own CPU, supports DMA, and does a lot of heavy lifting that makes it easy to write the software. In contrast, the Wozniak design does about 10% of what most reasonable people would consider sufficient for it to be called Disk ][ Interface Card, and yet there it was, and it worked beautifully, although all low level encoding is done in software.
+If you wonder how can these two cards do the same thing, they really don't. The IBM controller has its own CPU, supports DMA, and does a lot of heavy lifting that makes it easy to write the software. In contrast, the Wozniak design does about 10% of what most reasonable people would consider sufficient for it to be called Disk \]\[ Interface Card, and yet there it was, and it worked beautifully, although all low level encoding is done in software.
 
-As another example, consider the Apple ][ speaker. Most other computers at least have a simple timer that lets you play a sound with a given frequency. But on the Apple ][, each access of address `$C030` inverts the polarity of the speaker, and that's all of the support you get from the hardware. And yet, Paul Lutus gave us [The Electric Duet](https://arachnoid.com/electric_duet/index.html), which plays two voice music (though it produced an audible 14,080 Hz noise as a side effect of duty cycle modulation; Alex wrote his own player from scratch to fix this, and hacked into the binary code to replace the original player. This improved Electric Duet sounded [like this](images/jukebox.mp3)).
+As another example, consider the Apple \]\[ speaker. Most other computers at least have a simple timer that lets you play a sound with a given frequency. But on the Apple \]\[, each access of address `$C030` inverts the polarity of the speaker, and that's all of the support you get from the hardware. And yet, Paul Lutus gave us [The Electric Duet](https://arachnoid.com/electric_duet/index.html), which plays two voice music (though it produced an audible 14,080 Hz noise as a side effect of duty cycle modulation; Alex wrote his own player from scratch to fix this, and hacked into the binary code to replace the original player. This improved Electric Duet sounded [like this](images/jukebox.mp3)).
 
 This minimalist approach seems counter-intuitive, but only if difficult to write software is seen as a downside; yet software -- unlike hardware -- is free to distribute. The result was a cheap, powerful and interesting machine.
 
@@ -126,7 +126,7 @@ Besides, programmers love solving complex problems and take pride in exceptional
 
 ## In popular culture
 
-The Hollywood blockbuster The Terminator featured some 6502 code for Apple ][ in several scenes, seen on the Terminator's HUD:
+The Hollywood blockbuster The Terminator featured some 6502 code for Apple \]\[ in several scenes, seen on the Terminator's HUD:
 
 ![Terminator](images/terminator.jpg)
 
@@ -158,13 +158,13 @@ jmp     bx
 
 Because incrementing `cl` leaves the `ZF` and `SF` in the correct state that matches the semantics of `INX`, there is no more work to do, we simply load and execute the next opcode.
 
-All of these acrobatics are no longer needed, but back when we wrote this code Appler achieved 75% of the speed of a physical Apple ][ (which runs at 1 MHz) on a 4.75 MHz PC/XT.
+All of these acrobatics are no longer needed, but back when we wrote this code Appler achieved 75% of the speed of a physical Apple \]\[ (which runs at 1 MHz) on a 4.75 MHz PC/XT.
 
 ---
 
 ## Video memory and I/O memory
 
-Depending on the selected video mode, writes to some 6502 memory addresses need to be visualized to emulate the Apple ][ video controller. This complicates memory access emulation in general, since each instruction may need to do extra work depending on the (dynamic) address it uses.
+Depending on the selected video mode, writes to some 6502 memory addresses need to be visualized to emulate the Apple \]\[ video controller. This complicates memory access emulation in general, since each instruction may need to do extra work depending on the (dynamic) address it uses.
 
 This is implemented by individual emulation routines for each 256-byte page of the 6502 address space. These routines share the same instruction space used to implement the 6502 opcodes, occupying the second half of each 256-byte segment (so, the emulation routine for opcode $20 (`JSR`) shares the same segment as the emulation routines for reading and writing at addresses $2000...$20FF.
 
@@ -176,7 +176,7 @@ Both 40x24 text mode and low graphics mode are mapped to the PC 40x25 text mode.
 
 ![Akuma](images/akuma.png)
 
-The Apple ][ high resolution graphics mode is commonly referred to as `HGR`, named after the corresponding BASIC command. In that mode, there are 280x192 pixels. The high order bit of each byte of video memory selects between two color palettes, and the rest of the bits control 7 individual pixels:
+The Apple \]\[ high resolution graphics mode is commonly referred to as `HGR`, named after the corresponding BASIC command. In that mode, there are 280x192 pixels. The high order bit of each byte of video memory selects between two color palettes, and the rest of the bits control 7 individual pixels:
 
 * If a pixel-controlling bit is clear, the corresponding pixel is off.
 * If a pixel-controlling bit is set, the corresponding pixel is on. Depending on the color palette bit:
@@ -198,9 +198,9 @@ And now, the same image zoomed-in, so we can see the individual -- you guessed i
 
 ![HGR colors](images/colors2.png)
 
-Keep in mind, each vertical color line you see in this last image is half a pixel wide, two neighboring vertical lines making up a single vertical line of Apple ][ pixels. There are only 4 primary colors which are carefully selected so they combine together to produce the 6 perceived `HGR` colors; and there's no complex logic in hardware, if you light up two neighboring pixels, the colors "automatically" combine to produce white.
+Keep in mind, each vertical color line you see in this last image is half a pixel wide, two neighboring vertical lines making up a single vertical line of Apple \]\[ pixels. There are only 4 primary colors which are carefully selected so they combine together to produce the 6 perceived `HGR` colors; and there's no complex logic in hardware, if you light up two neighboring pixels, the colors "automatically" combine to produce white.
 
-At the time we wrote Appler we of course knew that the colors are supposed to be purple, blue, green, and orange, but we had never seen them displayed by an actual physical computer, because the Apple ][ displays that were available in Bulgaria were all monochrome-green. Alex looked at the schematics, and he used the actual resistor values of the DAC to calculate what the 4 primary colors should be. The values ended up in a table in the source code (because, sadly, they are not powers of two). So, when we first ran Appler on a color EGA display, it was very satisfying to see that the colors it displayed were indeed purple, blue, green and orange. :)
+At the time we wrote Appler we of course knew that the colors are supposed to be purple, blue, green, and orange, but we had never seen them displayed by an actual physical computer, because the Apple \]\[ displays that were available in Bulgaria were all monochrome-green. Alex looked at the schematics, and he used the actual resistor values of the DAC to calculate what the 4 primary colors should be. The values ended up in a table in the source code (because, sadly, they are not powers of two). So, when we first ran Appler on a color EGA display, it was very satisfying to see that the colors it displayed were indeed purple, blue, green and orange. :)
 
 As with everything else in Appler, the `HGR` emulation is extremely lean and mean, and there is a known issue (not a bug, since it was by design) that never got fixed. The way Alex wrote that code, bytes with the palette bit clear leave a half pixel artifact if cleared with `$80` (black 2), and vice versa. This doesn't seem to happen very often, but it happens a lot in some games. Mario Bros. by Atarisoft is one of them. These artifacts look like this:
 
@@ -214,9 +214,9 @@ Since at this point speed isn't important at all, this can be fixed. Some other 
 
 ## Task manager
 
-Appler has built-in Debugger, File Manager, Disk Manager, and Keyboard Setup utility. Like the emulation code itself, these utilities are written in 8088 assembly. Everything runs on a custom cooperative multi-tasking system, with a task manager switching between the Apple ][ emulator and the different utilities, without affecting their internal state (this is similar to the way multi-tasking is implemented in early versions of Macintosh OS and Windows).
+Appler has built-in Debugger, File Manager, Disk Manager, and Keyboard Setup utility. Like the emulation code itself, these utilities are written in 8088 assembly. Everything runs on a custom cooperative multi-tasking system, with a task manager switching between the Apple \]\[ emulator and the different utilities, without affecting their internal state (this is similar to the way multi-tasking is implemented in early versions of Macintosh OS and Windows).
 
-The debugger is quite handy, I have fond memories of my college roommate Ivo using it to disarm the clever copy protection of an Apple ][ game he wrote all by himself. I recently asked Ivo why did the game have copy protection at all, since I didn't think it was distributed commercially. His answer:
+The debugger is quite handy, I have fond memories of my college roommate Ivo using it to disarm the clever copy protection of an Apple \]\[ game he wrote all by himself. I recently asked Ivo why did the game have copy protection at all, since I didn't think it was distributed commercially. His answer:
 
 > Well, I wrote a sector editor (author's note: that's a program used to break copy protections), and then I thought hm, I should come up with an awesome unbreakable copy protection, and then I thought OK, I should write a game that I can copy-protect, and this is how Space Warrior (Космически боец) was created. There were in fact many layers of the copy protection: using invalid 6502 instructions to throw off boot tracers;  non-standard 6&2 encoding system fields; sectors that were physically destroyed with a razor (the game checking that a specific area of the disk could not be read); half of each track written at a half-track offset (since the floppy disk motor could move the head at smaller than a single track increments) -- to name a few.
 
@@ -239,24 +239,24 @@ Appler emulates:
 * Digital joystick (using arrow keys in Num Lock mode)
 * Floppy Disk Controller and two Floppy Disk Drives
 
-Here is the output from an Apple ][ hardware detection program written in 2021 by Marc A. Golombeck, running on Appler:
+Here is the output from an Apple \]\[ hardware detection program written in 2021 by Marc A. Golombeck, running on Appler:
 
 ![Detected Hardware](images/golombeck.jpg)
 
 # 6. Startup sequence
 
-The `bin` directory contains the pre-build binary `APPLER.EXE`. On DOSBOX, you can `cd` into the `bin` directory and just type `appler` to run Appler.
+The `bin` directory contains the pre-build binary `APPLER.EXE`. On DOSBox, you can `cd` into the `bin` directory and just type `appler` to run Appler.
 
 In addition, the `bin` directory contains:
 
-* `APPLE.ROM`: The 12 KB ROM from Правец-82. This is the Bulgarian-made clone of Apple ][, though we replaced the commie text `ПРАВЕЦ` with the original `Apple ][`. I think the rest of it was a pristine copy of the original ROM, but I don't know that for a fact.
+* `APPLE.ROM`: The 12 KB ROM from Правец-82. This is the Bulgarian-made clone of Apple \]\[, though we replaced the commie text `ПРАВЕЦ` with the original `Apple ][`. I think the rest of it was a pristine copy of the original ROM, but I don't know that for a fact.
 * `FLOPPY.ROM`: 256-bytes of pure Steve Wozniak genius, the Apple DOS bootstrap code, originally stored on the floppy disk controller. This was mapped at address $C600..$C6FF when the controller is inserted in slot 6 (by convention).
 * `MONITOR.LAB`: A file that can be loaded in the Appler Debugger, to show the symbolic names of the standard Apple routines from `APPLE.ROM`.
-* `APPLER.DSK`: A custom demo for Appler written in 6502 assembly by Ivo Beltchev, plus the Apple ][ classic Lode Runner.
+* `APPLER.DSK`: A custom demo for Appler written in 6502 assembly by Ivo Beltchev, plus the Apple \]\[ classic Lode Runner.
 
 At startup, Appler loads all `.ROM` files from its startup directory into memory. Usually, this is the two files `APPLE.ROM` and `FLOPPY.ROM`. If found, it will also "insert" `APPLER.DSK` into Drive 1.
 
-Next it executes the standard Apple ][ boot sequence. In the default configuration of the `bin` directory, this will boot `APPLER.DSK`, which will first play Ivo's demo, then `BRUN LR2+2` to execute Lode Runner. If you want to interrupt this sequence, as soon as you see the title `Apple ][`, hit `Ctrl+C` and wait. Once DOS loads, you'll hear a beep and you'll get the Apple Basic command prompt.
+Next it executes the standard Apple \]\[ boot sequence. In the default configuration of the `bin` directory, this will boot `APPLER.DSK`, which will first play Ivo's demo, then `BRUN LR2+2` to execute Lode Runner. If you want to interrupt this sequence, as soon as you see the title `Apple ][`, hit `Ctrl+C` and wait. Once DOS loads, you'll hear a beep and you'll get the Apple Basic command prompt.
 
 ![Lode Runner](images/LodeRunner.png)
 
@@ -278,7 +278,7 @@ Use the functional keys to access various Appler utilities:
 * `Alt+Esc` runs the DOS shell. Type `exit` to return to Appler.
 * `Alt+X` quits.
 
-While in one of the utilities, to switch to another utility without returning to the emulated Apple ][, hold `Alt` and press the corresponding functional key.
+While in one of the utilities, to switch to another utility without returning to the emulated Apple \]\[, hold `Alt` and press the corresponding functional key.
 
 ---
 
@@ -296,7 +296,7 @@ For a description of all commands supported on the command line in Debugger, see
 
 ## File manager
 
-Many Apple ][ games are stored as a single DOS 3.3 binary (`B`) file. File Manager can be used to extract them and save them on the PC file system, so they can be started without requiring to boot up the Apple DOS 3.3.
+Many Apple \]\[ games are stored as a single DOS 3.3 binary (`B`) file. File Manager can be used to extract them and save them on the PC file system, so they can be started without requiring to boot up the Apple DOS 3.3.
 
 To create an `.APL` file, first you need to load it in memory using `BLOAD` in Apple DOS 3.3 (which does support file names with spaces):
 
@@ -322,7 +322,7 @@ Now, hit `F2` to activate File Manager, and press `Alt+M` to highlight the `Memo
 
 Next time you run Appler, you can simply highlight an `.APL` file in the `Directory` window in File Manager and hit `F1` to run it.
 
-File Manager is also able to save the complete Apple ][ state in a file. To do this, when you make a new file in the `Memory` window, select `status` for `Type`.
+File Manager is also able to save the complete Apple \]\[ state in a file. To do this, when you make a new file in the `Memory` window, select `status` for `Type`.
 
 ---
 
@@ -341,9 +341,9 @@ INIT HELLO
 
 This will format the disk and make it bootable.
 
-With `.DSK` files, Appler assumes 6&2 encoding, which is used by most, but not all Apple ][ programs. When a program writes data, Appler attempts to decode the raw bytes, which will fail if the program uses a different encoding (for example, DOS 3.2 uses 5&3 encoding). In this case Disk Manager is summoned, requesting user input. It is possible that the program uses 6&2 encoding, but with non-standard values for various components of the sector image; in that case you can change the values in the `DOS 3.3 Sector Image` window, to help Appler decode (and encode) the data correctly.
+With `.DSK` files, Appler assumes 6&2 encoding, which is used by most, but not all Apple \]\[ programs. When a program writes data, Appler attempts to decode the raw bytes, which will fail if the program uses a different encoding (for example, DOS 3.2 uses 5&3 encoding). In this case Disk Manager is summoned, requesting user input. It is possible that the program uses 6&2 encoding, but with non-standard values for various components of the sector image; in that case you can change the values in the `DOS 3.3 Sector Image` window, to help Appler decode (and encode) the data correctly.
 
-If the Apple ][ program uses a completely different encoding, you can use `.NBL` instead of `.DSK` disk images. In this case Appler will not attempt to decode the raw bytes, and will not encode them on read operations. `.NBL` files are bigger than `.DSK` files, but they enable you to run DOS 3.2 or other non-standard programs.
+If the Apple \]\[ program uses a completely different encoding, you can use `.NBL` instead of `.DSK` disk images. In this case Appler will not attempt to decode the raw bytes, and will not encode them on read operations. `.NBL` files are bigger than `.DSK` files, but they enable you to run DOS 3.2 or other non-standard programs.
 
 ---
 
@@ -351,9 +351,9 @@ If the Apple ][ program uses a completely different encoding, you can use `.NBL`
 
 ![Keyboard Setup](images/F4-KeyboardSetup.png)
 
-The primary use of the Keyboard Setup utility is to assign ASCII codes (the Apple ][ keyboard does not use scancodes) to your keys.
+The primary use of the Keyboard Setup utility is to assign ASCII codes (the Apple \]\[ keyboard does not use scancodes) to your keys.
 
-Most Apple ][ games support joystick input. Appler emulates a digital joystick; its inputs can also be assigned to any key. Simply select one of the following non-ASCII codes (hex):
+Most Apple \]\[ games support joystick input. Appler emulates a digital joystick; its inputs can also be assigned to any key. Simply select one of the following non-ASCII codes (hex):
 
 * `80` button 0
 * `81` button 1
@@ -370,9 +370,9 @@ By default, the joystick inputs are assigned to the numeric keypad keys (when Nu
 
 A `.DSK` disk image simply stores raw bytes, 256 bytes per sector, 16 sectors per track, and up to 255 tracks (of course physical 5 1/4 floppies were limited to 35 tracks).
 
-Alex and I came up with the `.DSK` extension as well as the actual file format on our own. Since Appler is one of the very first Apple ][ emulators, it is possible that others adopted what was already an established format. It is also possible that it is a coincidence that all other emulators support this format, since both the format itself as well as the `.DSK` extension "just make sense".
+Alex and I came up with the `.DSK` extension as well as the actual file format on our own. Since Appler is one of the very first Apple \]\[ emulators, it is possible that others adopted what was already an established format. It is also possible that it is a coincidence that all other emulators support this format, since both the format itself as well as the `.DSK` extension "just make sense".
 
-Whatever the reason, there is a LOT of Apple ][ software available for download as `.DSK` files. Use Google, or try these links:
+Whatever the reason, there is a LOT of Apple \]\[ software available for download as `.DSK` files. Use Google, or try these links:
 
  * https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/
  * https://apple2online.com/
@@ -383,7 +383,7 @@ This is a low lever disk format which does not presume 6&2 encoding. `.NBL` disk
 
 ### `.APL`
 
-These files contain Apple ][ binaries, e.g. games that consist of a single file rather than an entire disk image. The first two bytes specify the address at which the program is to be loaded, the second two bytes specify the number of bytes to load from the rest of the file. This mimics DOS 3.3 binary (`B`) files.
+These files contain Apple \]\[ binaries, e.g. games that consist of a single file rather than an entire disk image. The first two bytes specify the address at which the program is to be loaded, the second two bytes specify the number of bytes to load from the rest of the file. This mimics DOS 3.3 binary (`B`) files.
 
 ### `.ROM`
 
@@ -391,9 +391,9 @@ This format is identical to `.APL`, except `.ROM` files are auto-loaded at start
 
 # 9. Building Appler
 
-I've created a [GitHub repo](https://github.com/zajo/TASM) that contains a TASM installation that can be used with [DOSBOX](https://www.dosbox.com/) to build Appler.
+I've created a [GitHub repo](https://github.com/zajo/TASM) that contains a TASM installation that can be used with [DOSBox](https://www.dosbox.com/) to build Appler.
 
-In DOSBOX, you need to mount both the TASM repo and the Appler repo as logical drives, then set the system path so that the TASM build tools are accessible from anywhere:
+In DOSBox, you need to mount both the TASM repo and the Appler repo as logical drives, then set the system path so that the TASM build tools are accessible from anywhere:
 
 ```
 mount a <PATH-TO-APPLER-REPO>
@@ -562,12 +562,12 @@ swap
 sound
 * Format: `sound on|off`
 * Example: `sound off`
-* Action: Turns Apple ][ sound on and off.
+* Action: Turns Apple \]\[ sound on and off.
 
 reset
 * Format: `reset`
 * Example: `reset`
-* Action: Cold RESET of the Apple ][.
+* Action: Cold RESET of the Apple \]\[.
 
 ?
 * Format: `? <expression>[,b][,d]`
@@ -580,13 +580,13 @@ When entering addresses or numbers, you can use simple mathematical expressions 
 
 ## II. Bulgarian semiconductor industry in the 1980s
 
-As mentioned earlier, in 1980s Bulgarian-made Apple ][ clones were available for free use across the country, in open computer centers that were operated by several different government organizations, all in one way or another connected to the Ministry of Education. In practice, the primary use of these computer centers was as free video game arcades, although there was a policy that any other use of the computers takes precedence. This was indeed a great way to get kids into learning to program.
+As mentioned earlier, in 1980s Bulgarian-made Apple \]\[ clones were available for free use across the country, in open computer centers that were operated by several different government organizations, all in one way or another connected to the Ministry of Education. In practice, the primary use of these computer centers was as free video game arcades, although there was a policy that any other use of the computers takes precedence. This was indeed a great way to get kids into learning to program.
 
 ![Computer club](images/computers.jpg)
 
-The reason why Bulgaria had developed semiconductor manufacturing is that in the Warsaw pact there was specialization of sorts for each member country, and Bulgaria was one of the members that specialized in personal computers. There were several brands, the most prominent one was Pravetz (Правец), named after the birth place of the Commpnist Party leader. The factory and the research facilities were located in Pravetz as well.
+The reason why Bulgaria had developed semiconductor manufacturing is that in the Warsaw pact there was specialization of sorts for each member country, and Bulgaria was one of the members that specialized in personal computers. There were several brands, the most prominent one was Pravetz (Правец), named after the birth place of the Communist Party leader. The factory and the research facilities were located in Pravetz as well.
 
-Besides the Apple ][ clone, the Pravetz factory produced IBM PC/XT clones, as well as a clone of the French Oric Atmos home computer under the name Pravetz-8D, pictured below with instruction manual in Russian -- indeed, the Soviet Union was a primary export market:
+Besides the Apple \]\[ clone, the Pravetz factory produced IBM PC/XT clones, as well as a clone of the French Oric Atmos home computer under the name Pravetz-8D, pictured below with instruction manual in Russian -- indeed, the Soviet Union was a primary export market:
 
 ![Pravetz 8D](images/8d.jpg)
 
@@ -612,7 +612,7 @@ Here is a page from the 8/7/1990 issue featuring Alex at line 4 and yours truly 
 
 This section preserves a bit of Alex's genius for which I don't have a better place to store.
 
-The Electric Duet is a music program for Apple ][ written by Paul Lutus, that plays music in two voices. It featured The Electronic Jukebox:
+The Electric Duet is a music program for Apple \]\[ written by Paul Lutus, that plays music in two voices. It featured The Electronic Jukebox:
 
 ![The Electric Duet](images/TheElectricDuet.png)
 
@@ -732,9 +732,9 @@ Original (Paul Lutus)            Alex Patalenski
 08C3:   50A3   BVC 0868
 ```
 
-> On the Apple ][, accessing address `$C030` flips the membrane of the speaker. That is all of the sound support we get from the hardware. To play music in two voices, these players access `$C030` at extremely precisely timed intervals. The timing is done based on knowledge of exactly how long each instruction takes to execute (the 6502 runs at 1 MHz). Alex's player sounds [like this](images/jukebox.mp3).
+> On the Apple \]\[, accessing address `$C030` flips the membrane of the speaker. That is all of the sound support we get from the hardware. To play music in two voices, these players access `$C030` at extremely precisely timed intervals. The timing is done based on knowledge of exactly how long each instruction takes to execute (the 6502 runs at 1 MHz). Alex's player sounds [like this](images/jukebox.mp3).
 
-Recently I discovered a different version of Alex's player in an Apple ][ game I had written. I don't know which of the two versions is an improvement on the other, they both sound the same to me. Here's the byte code:
+Recently I discovered a different version of Alex's player in an Apple \]\[ game I had written. I don't know which of the two versions is an improvement on the other, they both sound the same to me. Here's the byte code:
 
 ```
 6650: A9 01 85 42 85 43 85 44  85 45 A0 00 B1 1E D0 01
