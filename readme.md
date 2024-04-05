@@ -8,7 +8,7 @@ Appler is an Apple ][ emulator for IBM PC, written in 8088 assembly, running on 
 
 This repo contains the executable binaries as well as the complete source code. Distributed under the Boost Software License - Version 1.0.
 
-At the time of this writing, Apple ][ is an antique and MS-DOS is obsolete. However, Appler still runs on [DOSBOX](https://www.dosbox.com/) on Windows or on Mac. So now you can play Apple ][ games running on Appler running on DOSBOX running on MacOS. :)
+At the time of this writing, Apple ][ is an antique and MS-DOS is obsolete. However, Appler still runs on [DOSBox](https://www.dosbox.com/) on Windows or on Mac. So now you can play Apple ][ games running on Appler running on DOSBox running on MacOS. :)
 
 # Contents
 1. [Running Appler](#1-running-appler)
@@ -42,7 +42,7 @@ III. [The Electric Duet, improved](#iii-the-electric-duet-improved)
 
 To download Appler, click the green `Code` button in GitHub, and in the drop-down menu select `Download ZIP`. Double-click the downloaded file to unzip it.
 
-Next, download and install DOSBOX from https://www.dosbox.com/. Run DOSBOX, and on its command prompt enter the following commands (replacing `<path-to-appler` with the location where you unzipped Appler):
+Next, download and install DOSBox from https://www.dosbox.com/. Run DOSBox, and on its command prompt enter the following commands (replacing `<path-to-appler` with the location where you unzipped Appler):
 
 ```
 mount c <path-to-appler>
@@ -245,7 +245,7 @@ Here is the output from an Apple ][ hardware detection program written in 2021 b
 
 # 6. Startup sequence
 
-The `bin` directory contains the pre-build binary `APPLER.EXE`. On DOSBOX, you can `cd` into the `bin` directory and just type `appler` to run Appler.
+The `bin` directory contains the pre-build binary `APPLER.EXE`. On DOSBox, you can `cd` into the `bin` directory and just type `appler` to run Appler.
 
 In addition, the `bin` directory contains:
 
@@ -391,9 +391,9 @@ This format is identical to `.APL`, except `.ROM` files are auto-loaded at start
 
 # 9. Building Appler
 
-I've created a [GitHub repo](https://github.com/zajo/TASM) that contains a TASM installation that can be used with [DOSBOX](https://www.dosbox.com/) to build Appler.
+I've created a [GitHub repo](https://github.com/zajo/TASM) that contains a TASM installation that can be used with [DOSBox](https://www.dosbox.com/) to build Appler.
 
-In DOSBOX, you need to mount both the TASM repo and the Appler repo as logical drives, then set the system path so that the TASM build tools are accessible from anywhere:
+In DOSBox, you need to mount both the TASM repo and the Appler repo as logical drives, then set the system path so that the TASM build tools are accessible from anywhere:
 
 ```
 mount a <PATH-TO-APPLER-REPO>
@@ -584,7 +584,7 @@ As mentioned earlier, in 1980s Bulgarian-made Apple ][ clones were available for
 
 ![Computer club](images/computers.jpg)
 
-The reason why Bulgaria had developed semiconductor manufacturing is that in the Warsaw pact there was specialization of sorts for each member country, and Bulgaria was one of the members that specialized in personal computers. There were several brands, the most prominent one was Pravetz (Правец), named after the birth place of the Commpnist Party leader. The factory and the research facilities were located in Pravetz as well.
+The reason why Bulgaria had developed semiconductor manufacturing is that in the Warsaw pact there was specialization of sorts for each member country, and Bulgaria was one of the members that specialized in personal computers. There were several brands, the most prominent one was Pravetz (Правец), named after the birth place of the Communist Party leader. The factory and the research facilities were located in Pravetz as well.
 
 Besides the Apple ][ clone, the Pravetz factory produced IBM PC/XT clones, as well as a clone of the French Oric Atmos home computer under the name Pravetz-8D, pictured below with instruction manual in Russian -- indeed, the Soviet Union was a primary export market:
 
